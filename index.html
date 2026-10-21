@@ -229,22 +229,23 @@ nav a.active {
     box-shadow: inset 0 1px 0 rgba(255,255,255,0.05);
 }
 
-/* ===== СЕТКА ССЫЛОК — РАЗНООБРАЗИЕ ===== */
+/* ===== СЕТКА ССЫЛОК ===== */
 .grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
 }
 
-/* Делаем карточки разного размера */
+/* Раскладка карточек */
 .card:nth-child(1) { grid-column: span 2; }
 .card:nth-child(2) { grid-column: span 1; }
 .card:nth-child(3) { grid-column: span 1; }
 .card:nth-child(4) { grid-column: span 1; }
 .card:nth-child(5) { grid-column: span 1; }
 .card:nth-child(6) { grid-column: span 1; }
+.card:nth-child(7) { grid-column: span 1; }
 
-/* Чередуем высоту для разнообразия */
+/* Чередуем высоту */
 .card:nth-child(1) { min-height: 140px; }
 .card:nth-child(3) { min-height: 130px; }
 .card:nth-child(5) { min-height: 130px; }
@@ -427,7 +428,7 @@ nav a.active {
     transform: scale(1.15);
 }
 
-/* ===== КНОПКА СВЯЗИ — ЖИДКОЕ СТЕКЛО ===== */
+/* ===== КНОПКА СВЯЗИ ===== */
 .minecraft-btn {
     display: flex;
     align-items: center;
@@ -497,7 +498,7 @@ nav a.active {
 
 .minecraft-btn:active { transform: scale(0.99); }
 
-/* ===== БЛОК ВИДЕО — ЖИДКОЕ СТЕКЛО ===== */
+/* ===== БЛОК ВИДЕО ===== */
 .video-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -641,7 +642,7 @@ nav a.active {
     50% { opacity: 0.5; box-shadow: 0 0 0 8px rgba(0,255,136,0); }
 }
 
-/* ===== ИНФО — ЖИДКОЕ СТЕКЛО ===== */
+/* ===== ИНФО ===== */
 .info {
     max-width: 820px;
     margin: 0 auto;
@@ -749,7 +750,7 @@ nav a.active {
     font-weight: 700;
 }
 
-/* ===== МОДАЛКА — ЖИДКОЕ СТЕКЛО ===== */
+/* ===== МОДАЛКА ===== */
 .modal {
     display: none;
     position: fixed;
@@ -880,7 +881,7 @@ nav a.active {
     box-shadow: 0 0 20px rgba(255,255,255,0.05);
 }
 
-/* ===== ТОСТ — ЖИДКОЕ СТЕКЛО ===== */
+/* ===== ТОСТ ===== */
 #toast {
     position: fixed;
     bottom: 30px;
@@ -928,6 +929,7 @@ nav a.active {
     .card:nth-child(4) { grid-column: span 1; }
     .card:nth-child(5) { grid-column: span 1; }
     .card:nth-child(6) { grid-column: span 1; }
+    .card:nth-child(7) { grid-column: span 1; }
     .info-card { padding: 36px; }
 }
 
@@ -955,6 +957,12 @@ nav a.active {
 @media (max-width: 600px) {
     .grid { grid-template-columns: 1fr; }
     .card:nth-child(1) { grid-column: span 1; }
+    .card:nth-child(2) { grid-column: span 1; }
+    .card:nth-child(3) { grid-column: span 1; }
+    .card:nth-child(4) { grid-column: span 1; }
+    .card:nth-child(5) { grid-column: span 1; }
+    .card:nth-child(6) { grid-column: span 1; }
+    .card:nth-child(7) { grid-column: span 1; }
     .section-header { flex-wrap: wrap; gap: 12px; }
     .section-header .badge { font-size: 0.6rem; padding: 4px 10px; }
     .logo { font-size: 0.9rem; }
@@ -991,7 +999,7 @@ nav a.active {
         <div class="section-header">
             <h2>Ссылки</h2>
             <div class="line"></div>
-            <div class="badge">6 каналов</div>
+            <div class="badge">7 каналов</div>
         </div>
 
         <div class="grid">
@@ -1052,6 +1060,20 @@ nav a.active {
                         <p>Steam профиль</p>
                     </div>
                     <svg class="card-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#171a21"/><path d="M12 2a10 10 0 0 0-9.9 8.6l5.3 2.2a2.8 2.8 0 0 1 1.5-.4h.2l2.4-3.5v-.1a3.7 3.7 0 1 1 3.7 3.7h-.1l-3.4 2.4v.2a2.8 2.8 0 0 1-5.6.4L2 13.8A10 10 0 1 0 12 2zm-3.3 13.3l-1.2-.5a2.1 2.1 0 0 0 3.7-1.3 2.1 2.1 0 0 0-2.1-2.1c-.2 0-.3 0-.5.1l1.2.5a1.5 1.5 0 1 1-1.1 2.8zm8-2.8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zm0-4.3a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6z" fill="#fff"/></svg>
+                    <div class="card-arrow">→</div>
+                </div>
+            </a>
+
+            <!-- Карточка TikTok -->
+            <a href="https://www.tiktok.com/@med_y_3.a?_r=1&_t=ZT-9Ak70AqRqyE" target="_blank" class="card">
+                <div class="card-inner">
+                    <img src="https://i.ibb.co/bZNqGJm/photo-2026-09-02-14-57-33.jpg" class="avatar" alt="TikTok Avatar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="avatar-placeholder" style="display:none;">T</div>
+                    <div class="card-text">
+                        <h3>⁴²medy3a</h3>
+                        <p>TikTok</p>
+                    </div>
+                    <svg class="card-icon" viewBox="0 0 24 24"><path d="M12.5 2h3.2c.2 1.6 1 2.8 2.3 3.6 1 .6 2.2.9 3.5.9v3.2c-1.3 0-2.6-.4-3.8-1.1v6.6c0 4.4-3.6 7.8-8 7.6-3.8-.2-6.8-3.4-6.8-7.2 0-3.9 3.2-7.1 7.1-7.1.3 0 .6 0 .9.1v3.3c-.3-.1-.6-.2-.9-.2-2 0-3.7 1.6-3.7 3.6s1.6 3.6 3.6 3.6 3.6-1.6 3.6-3.6V2z" fill="#fff"/></svg>
                     <div class="card-arrow">→</div>
                 </div>
             </a>
@@ -1237,7 +1259,7 @@ if (document.readyState === 'loading') {
     revealCards();
 }
 
-/* ===== YOUTUBE: ПОСЛЕДНЕЕ ВИДЕО ===== */
+/* ===== YOUTUBE: ПОСЛЕДНЕЕ ВИДЕО (ИСПРАВЛЕНО) ===== */
 async function loadLatestYouTubeVideo() {
     const container = document.getElementById('youtube-container');
     const metaTitle = document.querySelector('#youtube-meta .video-title');
@@ -1245,27 +1267,30 @@ async function loadLatestYouTubeVideo() {
 
     const channelId = 'UCUBuQbrFSTHZdvZUeIlLRXA';
     const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`;
-    const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`;
+    
+    // Используем allorigins.win для обхода CORS и получения сырого XML
+    const proxyUrl = `https://api.allorigins.win/raw?url=${encodeURIComponent(rssUrl)}`;
 
     try {
-        const res = await fetch(apiUrl);
-        const data = await res.json();
+        const res = await fetch(proxyUrl);
+        if (!res.ok) throw new Error('Ошибка сети');
+        
+        const xmlText = await res.text();
+        
+        // Парсим XML вручную
+        const parser = new DOMParser();
+        const xmlDoc = parser.parseFromString(xmlText, "text/xml");
+        
+        const entry = xmlDoc.querySelector("entry");
+        if (!entry) throw new Error('Видео не найдено в ленте');
 
-        if (data.status !== 'ok' || !data.items || !data.items.length) {
-            throw new Error('RSS не вернул видео');
-        }
-
-        const latest = data.items[0];
-        const videoIdMatch = latest.link.match(/v=([^&]+)/);
-        const videoId = videoIdMatch ? videoIdMatch[1] : null;
-
-        if (!videoId) throw new Error('Не удалось получить ID видео');
-
-        let dateStr = '';
-        if (latest.pubDate) {
-            const d = new Date(latest.pubDate);
-            dateStr = d.toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
-        }
+        const videoId = entry.querySelector("id").textContent.split(":").pop();
+        const title = entry.querySelector("title").textContent;
+        
+        // Форматируем дату
+        const pubDateStr = entry.querySelector("published").textContent;
+        const d = new Date(pubDateStr);
+        const dateStr = d.toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' });
 
         container.innerHTML = `
             <iframe 
@@ -1275,7 +1300,7 @@ async function loadLatestYouTubeVideo() {
             </iframe>
         `;
 
-        metaTitle.textContent = latest.title || 'Последнее видео';
+        metaTitle.textContent = title || 'Последнее видео';
         metaDate.textContent = dateStr ? `Опубликовано: ${dateStr}` : '';
 
     } catch (e) {
